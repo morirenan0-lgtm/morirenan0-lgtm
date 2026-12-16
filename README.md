@@ -1,6 +1,7 @@
 ## Welcome to my Profile 👋, I am Renan Mori
 
-🚀**Junior ADS
+🚀**Junior ADS,
+
 JavaScript & Html
  Brasil
 
