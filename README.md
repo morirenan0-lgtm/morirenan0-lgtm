@@ -5,6 +5,10 @@
 JavaScript & Html
 
  Brasil 
+ 
+## Me siga no Instagram
+
+[![Instagram](https://img.shields.io/badge/Instagram-%40RENAN.fx018-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/renan.fx018/)
 
  ## 🚀 Philosophy
 
