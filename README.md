@@ -1,3 +1,6 @@
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:003B80&height=200&section=header&text=RENAN%20DEV&fontSize=55&fontColor=00AFFF&animation=fadeIn&fontAlignY=38&desc=Desenvolvimento%20de%20Software&descAlignY=60&descSize=18"/>
 ## Welcome to my Profile 👋, I am Renan Mori
 
 🚀**Junior ADS,
